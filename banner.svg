@@ -79,9 +79,9 @@
       </rect>
     </g>
 
-    <rect x="104" y="150" width="280" height="2" fill="url(#accent)"/>
+    <rect x="104" y="166" width="280" height="2" fill="url(#accent)"/>
 
-    <text x="100" y="192" font-size="52" font-weight="700" letter-spacing="16" fill="#FB923C">DIGITAL</text>
+    <text x="100" y="212" font-size="52" font-weight="700" letter-spacing="16" fill="#FB923C">DIGITAL</text>
     <text x="102" y="230" font-size="16" font-weight="600" letter-spacing="3" fill="#FDE68A">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
   </g>
 
@@ -107,3 +107,4 @@
     <animate attributeName="opacity" values="0;.85;0" dur="8s" repeatCount="indefinite"/>
   </use>
 </svg>
+
