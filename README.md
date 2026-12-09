@@ -1,7 +1,7 @@
 ﻿<div align="center">
 
 <a href="https://subamori-digital.vercel.app/">
-  <img src="./banner.svg" alt="Subamori Digital banner" width="100%" />
+  <img src="./banner.svg?v=3" alt="Subamori Digital banner" width="100%" />
 </a>
 
 <br/>
@@ -88,7 +88,8 @@ Typical turnaround is **5–7 days** from approved live preview to launch.
 
 <div align="center">
   <a href="https://subamori-digital.vercel.app/">
-    <img src="./footer-banner.svg" alt="Subamori Digital animated footer" width="100%" />
+    <img src="./footer-banner.svg?v=3" alt="Subamori Digital animated footer" width="100%" />
   </a>
   <sub>Founded by <b>Josep Arismendiz</b> · Subamori Digital · Web design &amp; digital solutions for Texas businesses</sub>
 </div>
+
