@@ -10,7 +10,7 @@
     </linearGradient>
     <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".7"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
@@ -20,8 +20,8 @@
     </linearGradient>
     <linearGradient id="cloudFill" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#F48C56" stop-opacity="0"/>
-      <stop offset=".35" stop-color="#F48C56" stop-opacity=".75"/>
-      <stop offset=".7" stop-color="#FDBA74" stop-opacity=".85"/>
+      <stop offset=".35" stop-color="#F48C56" stop-opacity=".8"/>
+      <stop offset=".7" stop-color="#FDBA74" stop-opacity=".9"/>
       <stop offset="1" stop-color="#FDBA74" stop-opacity="0"/>
     </linearGradient>
 
@@ -30,23 +30,17 @@
     </clipPath>
 
     <filter id="cloud" x="-30%" y="-40%" width="160%" height="180%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.01 0.018" numOctaves="4" seed="7" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="70" result="warp"/>
-      <feGaussianBlur in="warp" stdDeviation="10"/>
-    </filter>
-    <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
-      <feGaussianBlur stdDeviation="2.5" result="g"/>
-      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="50" result="warp"/>
+      <feGaussianBlur in="warp" stdDeviation="6"/>
     </filter>
 
     <path id="spark" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5 Z" fill="#FFFFFF"/>
-    <path id="petal" d="M0 0 C5 -5 12 -5 16 0 C12 5 5 5 0 0 Z" fill="#FDBA74"/>
+    <path id="petal" d="M0 0 C5 -6 13 -6 18 0 C13 6 5 6 0 0 Z" fill="#FDBA74"/>
   </defs>
 
-  <!-- Sky -->
   <rect width="1200" height="320" fill="url(#sky)"/>
 
-  <!-- Stars -->
   <g fill="#FFFFFF">
     <circle cx="90" cy="40" r="1.2"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
     <circle cx="220" cy="90" r="1"><animate attributeName="opacity" values=".3;.9;.3" dur="4.1s" repeatCount="indefinite"/></circle>
@@ -58,43 +52,39 @@
     <circle cx="1010" cy="22" r="1"><animate attributeName="opacity" values=".3;.9;.3" dur="3.8s" repeatCount="indefinite"/></circle>
     <circle cx="1120" cy="78" r="1.2"><animate attributeName="opacity" values=".3;1;.3" dur="3.9s" repeatCount="indefinite"/></circle>
   </g>
-  <use href="#spark" x="215" y="42" transform="scale(.8)"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></use>
-  <use href="#spark" x="850" y="105" transform="scale(1)"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></use>
+  <use href="#spark" x="212" y="42" transform="scale(.8)"><animate attributeName="opacity" values=".2;1;.2" dur="3s" repeatCount="indefinite"/></use>
+  <use href="#spark" x="846" y="104" transform="scale(1)"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></use>
 
-  <!-- Shooting star -->
-  <line x1="640" y1="30" x2="700" y2="58" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity="0">
+  <line x1="740" y1="78" x2="800" y2="106" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" opacity="0">
     <animateTransform attributeName="transform" type="translate" values="0 0; 200 100" dur="7s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0;0;.9;0;0" keyTimes="0;.6;.7;.8;1" dur="7s" repeatCount="indefinite"/>
   </line>
 
-  <!-- Sunset clouds, right and bottom, organic and drifting -->
   <g filter="url(#cloud)">
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0; -30 0; 0 0" dur="22s" repeatCount="indefinite"/>
       <ellipse cx="960" cy="262" rx="290" ry="50" fill="url(#cloudFill)"/>
       <ellipse cx="1090" cy="215" rx="200" ry="44" fill="#FDBA74" opacity=".7"/>
-      <ellipse cx="700" cy="300" rx="320" ry="34" fill="#7C5295" opacity=".55"/>
+      <ellipse cx="700" cy="300" rx="320" ry="34" fill="#7C5295" opacity=".5"/>
       <ellipse cx="560" cy="306" rx="240" ry="26" fill="#F48C56" opacity=".5"/>
     </g>
   </g>
-  <rect x="0" y="292" width="1200" height="28" fill="url(#cloudFill)" opacity=".55"/>
+  <rect x="0" y="290" width="1200" height="30" fill="#F48C56" opacity=".6"/>
 
-  <!-- Title block -->
   <g font-family="Plus Jakarta Sans, Arial, sans-serif">
-    <text x="100" y="128" font-size="74" font-weight="800" letter-spacing="10" fill="#FFFFFF" filter="url(#soft)">SUBAMORI</text>
+    <text x="100" y="128" font-size="74" font-weight="800" letter-spacing="10" fill="#FFFFFF">SUBAMORI</text>
     <g clip-path="url(#titleClip)">
-      <rect x="-300" y="50" width="240" height="100" fill="url(#sheen)">
+      <rect x="-300" y="50" width="200" height="100" fill="url(#sheen)">
         <animate attributeName="x" values="-300;1000;1000" keyTimes="0;.75;1" dur="5s" repeatCount="indefinite"/>
       </rect>
     </g>
 
-    <rect x="104" y="146" width="360" height="2" fill="url(#accent)"/>
+    <rect x="104" y="150" width="280" height="2" fill="url(#accent)"/>
 
     <text x="100" y="192" font-size="52" font-weight="700" letter-spacing="16" fill="#FB923C">DIGITAL</text>
     <text x="102" y="230" font-size="16" font-weight="600" letter-spacing="3" fill="#FDE68A">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
   </g>
 
-  <!-- Glass pills -->
   <g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">
     <rect x="101" y="252" width="222" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
     <text x="212" y="271" fill="#FFFFFF">HIGH-CONVERTING SITES</text>
@@ -104,16 +94,15 @@
     <text x="651" y="271" fill="#FFFFFF">100% CLIENT OWNERSHIP</text>
   </g>
 
-  <!-- Falling petals -->
-  <use href="#petal" x="520" y="170" opacity=".85">
+  <use href="#petal" x="520" y="170" opacity=".9">
     <animateTransform attributeName="transform" type="translate" values="0 0; 60 -20; 120 -10" dur="7s" repeatCount="indefinite" additive="sum"/>
     <animate attributeName="opacity" values="0;.9;0" dur="7s" repeatCount="indefinite"/>
   </use>
-  <use href="#petal" x="700" y="200" opacity=".85" transform="rotate(30 700 200)">
+  <use href="#petal" x="700" y="200" opacity=".9" transform="rotate(30 700 200)">
     <animateTransform attributeName="transform" type="translate" values="0 0; 80 -30; 160 -20" dur="9s" repeatCount="indefinite" additive="sum"/>
     <animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/>
   </use>
-  <use href="#petal" x="420" y="120" opacity=".8" transform="rotate(-20 420 120)">
+  <use href="#petal" x="420" y="120" opacity=".85" transform="rotate(-20 420 120)">
     <animateTransform attributeName="transform" type="translate" values="0 0; 50 -40; 110 -30" dur="8s" repeatCount="indefinite" additive="sum"/>
     <animate attributeName="opacity" values="0;.85;0" dur="8s" repeatCount="indefinite"/>
   </use>
