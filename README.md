@@ -1,60 +1,86 @@
 ﻿<div align="center">
 
-<img src="https://img.shields.io/badge/SUBAMORI%20DIGITAL-09090B?style=for-the-badge&logoColor=F59E0B&labelColor=09090B&color=F59E0B" alt="Subamori Digital" height="40" />
+<!-- Banner minimalista estilizado -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:0F172A,100:EA580C&height=210&section=header&text=SUBAMORI%20DIGITAL&fontSize=44&fontColor=FAF7F2&fontAlignY=38&desc=High-Converting%20Websites%20for%20Texas%20Service%20Businesses%20%F0%9F%87%BA%F0%9F%87%B8&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Subamori Digital Banner" />
 
-### High-speed, mobile-first websites for Texas home-service businesses
+<br/>
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-subamori--digital.vercel.app-F59E0B?style=flat-square&labelColor=09090B)](https://subamori-digital.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-subamoridigital%40gmail.com-09090B?style=flat-square&labelColor=F59E0B)](mailto:subamoridigital@gmail.com)
+<!-- Subtítulo animado -->
+<a href="https://subamori-digital.vercel.app/">
+  <img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=19&duration=3200&pause=1000&color=EA580C&center=true&vCenter=true&width=680&lines=Fast%2C+Mobile-First+Websites+Launched+in+5%E2%80%937+Days;Built+to+Turn+Google+%26+Social+Traffic+Into+Booked+Calls;100%25+Client+Ownership+%C2%B7+Zero+Monthly+Lock-In" alt="Typing SVG" />
+</a>
+
+<br/>
+
+<!-- Botones de Redes y Sitio Web -->
+<p>
+  <a href="https://subamori-digital.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Official_Website-subamori--digital.vercel.app-064E3B?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+  <a href="https://www.instagram.com/subamori.digital/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@subamori.digital-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://www.facebook.com/TU-PAGINA-DE-FACEBOOK" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-Subamori_Digital-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="mailto:subamoridigital@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Studio-EA580C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 </div>
 
 ---
 
-## About
+### 🏗️ What We Build
 
-**Subamori Digital** builds fast, custom-coded landing pages and local service websites for contractors, roofers, cleaners, and remodelers across the US. We replace slow, bloated Wix and WordPress sites with clean HTML5 and Tailwind builds that load quickly on phones, where most local homeowners search.
+We partner with **local contractors, remodelers, cleaners, and home service professionals across Texas** to replace outdated pages—or social-only profiles—with fast, high-converting web experiences engineered to capture local leads.
 
-**Founder:** Josep Arismendiz, Software & AI Engineering student based in Peru, building production web work for US local service clients.
-
-## Featured Live Demos
-
-| Demo | Industry | Link |
-|------|----------|------|
-| Agency landing page | Web design studio | [Open](https://subamori-digital.vercel.app/) |
-| Roofing & exterior | Roofing, storm restoration | [Open](https://subamori-digital.vercel.app/demo-roofing.html) |
-| Residential cleaning | Cleaning, detailing | [Open](https://subamori-digital.vercel.app/demo-cleaning.html) |
-| Kingdom Construction redesign | Remodeling, El Paso, TX | [Open](https://subamori-digital.vercel.app/preview-kingdom-construction.html) |
-
-## Tech Stack & Engineering Focus
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-## How We Build
-
-1. **Performance first.** Lean HTML, optimized assets, and minimal scripts, targeting 95+ Lighthouse mobile scores.
-2. **Local SEO built in.** Clean semantic structure, NAP (name, address, phone) schema markup, and city-level service pages.
-3. **You own everything.** Full source code and domain control, delivered with $0 monthly platform lock-in.
-
-## Work With Us
-
-- Email: [subamoridigital@gmail.com](mailto:subamoridigital@gmail.com)
-- Site: [subamori-digital.vercel.app](https://subamori-digital.vercel.app/)
-
-Typical turnaround is 5–7 days from approved preview to launch.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>⚡ Speed & Conversion First</h4>
+      <ul>
+        <li><b>5–7 Day Turnaround:</b> From custom homepage concept to live SSL deployment.</li>
+        <li><b>Mobile-First Architecture:</b> Sticky click-to-call bars, interactive scope estimators, and frictionless quote forms.</li>
+        <li><b>Local SEO Ready:</b> Structured Schema.org NAP data, fast Core Web Vitals, and city-targeted copy.</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🛠️ Core Tech Stack</h4>
+      <p>
+        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+        <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+        <img src="https://img.shields.io/badge/Figma_%2F_Canva-00C4CC?style=flat-square&logo=canva&logoColor=white" />
+      </p>
+      <p>Clean, zero-bloat codebases with instant load speeds and <b>100% client ownership</b>.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
+### 🌐 Featured Live Concepts & Demos
+
+| Project / Concept | Trade & Location | Highlights | Live Preview |
+| :--- | :--- | :--- | :--- |
+| **Subamori Digital HQ** | Digital Web Studio · Texas | Agency portfolio, 5–7 day workflow, interactive scope | [View Live ↗](https://subamori-digital.vercel.app/) |
+| **Lay's Remodeling LLC** | Home Remodeling · El Paso, TX | Sunlit Desert Craft UI, interactive timeline estimator, click-to-call | [View Preview ↗](https://subamoridigital-cpu.vercel.app/preview-lays-remodeling.html) |
+
+---
+
+### 📊 Studio Activity & Focus
+
 <div align="center">
-<sub>Built by Subamori Digital · Deployed on Vercel</sub>
+  <img src="https://github-readme-stats.vercel.app/api?username=subamoridigital-cpu&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=F97316&icon_color=10B981&text_color=E2E8F0" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=subamoridigital-cpu&layout=compact&theme=tokyonight&hide_border=true&bg_color=0F172A&title_color=F97316&text_color=E2E8F0" height="165" alt="Top Languages" />
+</div>
+
+<br/>
+
+<div align="center">
+  <sub>Founded by <b>Josep Arismendiz</b> · Building fast digital storefronts for Texas local businesses.</sub>
 </div>
