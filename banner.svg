@@ -1,6 +1,6 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Subamori Digital banner</title>
-  <desc id="bannerDesc">Twilight banner with a geometric S monogram, sunset clouds, the studio name, tagline, and service pills.</desc>
+  <desc id="bannerDesc">Twilight sky banner with the Subamori Digital S monogram, studio name, tagline, and service pills.</desc>
   <defs>
     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#1A1B4B"/>
@@ -18,16 +18,13 @@
       <stop offset="1" stop-color="#F97316"/>
     </linearGradient>
 
-    <!-- Sheen: soft band clipped to the title area with feathered edges -->
+    <!-- Sheen: feathered band, masked to the title only -->
     <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".6"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="titleClip">
-      <rect x="290" y="80" width="600" height="90"/>
-    </clipPath>
-    <mask id="titleMask">
+    <mask id="titleMask" maskUnits="userSpaceOnUse" x="290" y="80" width="600" height="90">
       <rect x="290" y="80" width="600" height="90" fill="#FFFFFF"/>
     </mask>
 
@@ -38,17 +35,16 @@
       <feGaussianBlur in="warp" stdDeviation="14"/>
     </filter>
     <filter id="glowBlur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feGaussianBlur stdDeviation="4" result="b"/>
       <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
     </filter>
 
     <!-- 4-point sparkle -->
     <path id="spark" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5 Z" fill="#FFFFFF"/>
 
-    <!-- S monogram: one closed outline path shared by outer, core, and interior -->
-    <path id="sOuter" d="M160 20 L60 20 L30 50 L30 110 L60 140 L130 140 L130 160 L30 160 L30 190 L160 190 L190 160 L190 100 L160 70 L70 70 L70 60 L160 60 Z"/>
-    <path id="sCore" d="M152 28 L66 28 L40 54 L40 106 L66 132 L138 132 L138 152 L40 152 L40 182 L152 182 L180 154 L180 102 L152 78 L62 78 L62 70 L152 70 Z"/>
-    <clipPath id="sCoreClip"><use href="#sCore"/></clipPath>
+    <!-- S monogram geometry (drawn in a 200x200 local box, centered at 0,0 after translate) -->
+    <!-- Outer white contour: two stacked chevron-stroke S shape -->
+    <path id="sWhiteOuter" d="M150 30 L60 30 L20 70 L20 118 L60 158 L110 158 L110 172 L30 172 L30 170 L20 180 L80 180 L170 90 L170 58 L120 34 Z" fill="none"/>
   </defs>
 
   <!-- Sky -->
@@ -66,10 +62,8 @@
     <circle cx="1010" cy="22" r="1" opacity=".7"/>
     <circle cx="1120" cy="78" r="1.2" opacity=".8"><animate attributeName="opacity" values=".3;1;.3" dur="3.9s" repeatCount="indefinite"/></circle>
   </g>
-  <use href="#spark" x="300" y="60" transform="scale(.9)"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></use>
-  <use href="#spark" x="960" y="110" transform="scale(1.1)"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></use>
 
-  <!-- Organic illuminated clouds -->
+  <!-- Organic illuminated clouds (right and bottom horizon) -->
   <g filter="url(#cloud)" opacity=".85">
     <ellipse cx="960" cy="250" rx="260" ry="46" fill="#F48C56" opacity=".55"/>
     <ellipse cx="1080" cy="210" rx="190" ry="40" fill="#FDBA74" opacity=".6"/>
@@ -78,29 +72,28 @@
   </g>
   <rect x="0" y="286" width="1200" height="34" fill="url(#horizon)" opacity=".7"/>
 
-  <!-- Geometric S monogram (left, gently floating) -->
-  <g transform="translate(60 50)" filter="url(#glowBlur)">
-    <animateTransform attributeName="transform" type="translate" values="60 50; 60 42; 60 50" dur="6s" repeatCount="indefinite"/>
-    <use href="#sOuter" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="miter"/>
-    <use href="#sCore" fill="url(#orangeCore)"/>
-    <g clip-path="url(#sCoreClip)">
-      <path d="M70 36 L152 36 L152 174 L70 174 Z" fill="#1A1B4B" opacity=".92"/>
-    </g>
-    <g stroke="#FDBA74" stroke-opacity=".5" stroke-width="1">
-      <line x1="72" y1="54" x2="104" y2="66"/>
-      <line x1="104" y1="66" x2="134" y2="48"/>
-      <line x1="104" y1="66" x2="96" y2="114"/>
-      <line x1="96" y1="114" x2="136" y2="140"/>
+  <!-- S monogram (left, floating) -->
+  <g transform="translate(120 160)" filter="url(#glowBlur)">
+    <animateTransform attributeName="transform" type="translate" values="120 160; 120 152; 120 160" dur="6s" repeatCount="indefinite"/>
+    <!-- Outer white stroke band -->
+    <path d="M0 -110 C-40 -110 -60 -85 -60 -60 L-60 -10 C-60 15 -40 30 -20 30 L30 30 C50 30 60 45 60 65 L60 75 C60 100 40 115 20 115 L-30 115 L-70 80 L-70 -80 Z" fill="none" stroke="#FFFFFF" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" transform="translate(0 0)"/>
+    <!-- Orange inner band -->
+    <path d="M10 -95 C-25 -95 -45 -75 -45 -55 L-45 -15 C-45 6 -30 16 -15 16 L30 16 C42 16 48 30 48 50 L48 62 C48 84 30 98 10 98 L-30 98 L-55 75 L-55 -70 Z" fill="none" stroke="url(#orangeCore)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+    <!-- Dark constellation interior -->
+    <path d="M-10 -60 L10 -60 L14 -40 L-10 -40 Z" fill="#1A1B4B" opacity="0"/>
+    <g stroke="#E2E8F0" stroke-opacity=".55" stroke-width="1">
+      <line x1="-28" y1="-48" x2="0" y2="-28"/>
+      <line x1="0" y1="-28" x2="26" y2="-48"/>
+      <line x1="0" y1="-28" x2="-6" y2="16"/>
+      <line x1="-6" y1="16" x2="28" y2="36"/>
     </g>
     <g fill="#FFFFFF">
-      <circle cx="72" cy="54" r="1.8"/>
-      <circle cx="104" cy="66" r="2.2"/>
-      <circle cx="134" cy="48" r="1.8"/>
-      <circle cx="96" cy="114" r="1.8"/>
-      <circle cx="136" cy="140" r="2"/>
+      <circle cx="-28" cy="-48" r="1.8"/><circle cx="0" cy="-28" r="2"/><circle cx="26" cy="-48" r="1.8"/>
+      <circle cx="-6" cy="16" r="1.8"/><circle cx="28" cy="36" r="2"/>
     </g>
-    <use href="#spark" x="118" y="92" transform="scale(.6)"><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></use>
-    <use href="#spark" x="82" y="160" transform="scale(.45)"><animate attributeName="opacity" values="1;.3;1" dur="3.1s" repeatCount="indefinite"/></use>
+    <use href="#spark" x="-26" y="-48" transform="scale(.7)"><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></use>
+    <use href="#spark" x="26" y="-48" transform="scale(.6)"><animate attributeName="opacity" values="1;.3;1" dur="3.1s" repeatCount="indefinite"/></use>
+    <use href="#spark" x="0" y="-28" transform="scale(.55)"><animate attributeName="opacity" values=".3;1;.3" dur="2.8s" repeatCount="indefinite"/></use>
   </g>
 
   <!-- Drifting wind petals -->
@@ -113,17 +106,12 @@
       <animateTransform attributeName="transform" type="translate" values="0 0; 80 -30; 160 -20" dur="9s" repeatCount="indefinite" additive="sum"/>
       <animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/>
     </ellipse>
-    <ellipse cx="380" cy="250" rx="4" ry="1.8" transform="rotate(-10 380 250)">
-      <animateTransform attributeName="transform" type="translate" values="0 0; 50 -40; 110 -30" dur="8s" repeatCount="indefinite" additive="sum"/>
-      <animate attributeName="opacity" values="0;.85;0" dur="8s" repeatCount="indefinite"/>
-    </ellipse>
   </g>
 
   <!-- Title block -->
   <g font-family="Plus Jakarta Sans, Arial, sans-serif">
     <text x="300" y="150" font-size="72" font-weight="800" letter-spacing="10" fill="#FFFFFF">SUBAMORI</text>
-    <!-- Sheen clipped and masked to the title area; feathered at both ends -->
-    <g mask="url(#titleMask)" clip-path="url(#titleClip)">
+    <g mask="url(#titleMask)">
       <rect x="180" y="80" width="260" height="90" fill="url(#sheenGrad)" opacity=".75">
         <animate attributeName="x" values="180;720;720" keyTimes="0;.7;1" dur="5s" repeatCount="indefinite"/>
       </rect>
