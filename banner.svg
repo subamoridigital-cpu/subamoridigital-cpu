@@ -1,123 +1,140 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="320">
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Subamori Digital banner</title>
+  <desc id="bannerDesc">Twilight banner with a geometric S monogram, sunset clouds, and the studio name and tagline.</desc>
   <defs>
-    <!-- Gradiente cielo crepuscular del logo -->
-    <linearGradient id="twilightSky" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E1B4B"/>
-      <stop offset="45%" stop-color="#3730A3"/>
-      <stop offset="78%" stop-color="#9A3412"/>
-      <stop offset="100%" stop-color="#FDBA74"/>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A1B4B"/>
+      <stop offset=".45" stop-color="#2E2A72"/>
+      <stop offset=".75" stop-color="#7C5295"/>
+      <stop offset="1" stop-color="#F48C56"/>
     </linearGradient>
-
-    <!-- Brillo naranja del isotipo -->
-    <linearGradient id="brandOrange" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FB923C"/>
-      <stop offset="100%" stop-color="#EA580C"/>
+    <linearGradient id="horizon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#F48C56" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FDBA74" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#F48C56" stop-opacity="0"/>
     </linearGradient>
-
-    <!-- Resplandor suave -->
-    <radialGradient id="sunsetGlow" cx="85%" cy="80%" r="55%">
-      <stop offset="0%" stop-color="#FDBA74" stop-opacity="0.55"/>
-      <stop offset="50%" stop-color="#F97316" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#1E1B4B" stop-opacity="0"/>
+    <linearGradient id="sMain" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#FFFFFF" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#FDBA74" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#FDBA74" stop-opacity="0"/>
     </radialGradient>
 
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    <!-- Organic sunset clouds -->
+    <filter id="cloud" x="-30%" y="-30%" width="160%" height="160%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="4" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="60" result="warp"/>
+      <feGaussianBlur in="warp" stdDeviation="14"/>
     </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <filter id="glowBlur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- 4-point sparkle -->
+    <path id="spark" d="M0 -6 L1.6 -1.6 L6 0 L1.6 1.6 L0 6 L-1.6 1.6 L-6 0 L-1.6 -1.6 Z" fill="#FFFFFF"/>
   </defs>
 
-  <!-- Fondo base -->
-  <rect width="1200" height="320" rx="18" fill="url(#twilightSky)"/>
-  <rect width="1200" height="320" rx="18" fill="url(#sunsetGlow)"/>
+  <!-- Sky -->
+  <rect width="1200" height="320" fill="url(#sky)"/>
 
-  <!-- Nubes estilizadas animadas -->
-  <g opacity="0.22" fill="#FFF7ED">
-    <ellipse cx="950" cy="240" rx="260" ry="48">
-      <animate attributeName="cx" values="950;920;950" dur="14s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="780" cy="270" rx="210" ry="38">
-      <animate attributeName="cx" values="780;815;780" dur="18s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="260" cy="65" rx="190" ry="30" opacity="0.5">
-      <animate attributeName="cx" values="260;290;260" dur="16s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-
-  <!-- Estrellas parpadeantes (estilo constelación) -->
+  <!-- Starfield -->
   <g fill="#FFFFFF">
-    <path d="M120 48 L123 56 L131 59 L123 62 L120 70 L117 62 L109 59 L117 56 Z">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="3.2s" repeatCount="indefinite"/>
-    </path>
-    <path d="M460 36 L462 42 L468 44 L462 46 L460 52 L458 46 L452 44 L458 42 Z">
-      <animate attributeName="opacity" values="0.9;0.2;0.9" dur="4s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1080 58 L1083 66 L1091 69 L1083 72 L1080 80 L1077 72 L1069 69 L1077 66 Z">
-      <animate attributeName="opacity" values="0.4;1;0.4" dur="2.8s" repeatCount="indefinite"/>
-    </path>
-    <circle cx="340" cy="80" r="2">
-      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="880" cy="48" r="2.2">
-      <animate attributeName="opacity" values="0.8;0.2;0.8" dur="2.9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1130" cy="140" r="1.8">
-      <animate attributeName="opacity" values="0.3;1;0.3" dur="4.2s" repeatCount="indefinite"/>
-    </circle>
+    <circle cx="90" cy="40" r="1.2" opacity=".8"><animate attributeName="opacity" values=".2;1;.2" dur="3.2s" repeatCount="indefinite"/></circle>
+    <circle cx="220" cy="90" r="1" opacity=".6"><animate attributeName="opacity" values=".3;.9;.3" dur="4.1s" repeatCount="indefinite"/></circle>
+    <circle cx="380" cy="30" r="1.3" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2.7s" repeatCount="indefinite"/></circle>
+    <circle cx="520" cy="70" r="1" opacity=".5"/>
+    <circle cx="640" cy="28" r="1.2" opacity=".8"><animate attributeName="opacity" values=".3;1;.3" dur="3.6s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="96" r="1" opacity=".6"/>
+    <circle cx="880" cy="44" r="1.3" opacity=".9"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+    <circle cx="1010" cy="22" r="1" opacity=".7"/>
+    <circle cx="1120" cy="78" r="1.2" opacity=".8"><animate attributeName="opacity" values=".3;1;.3" dur="3.9s" repeatCount="indefinite"/></circle>
   </g>
+  <use href="#spark" x="300" y="60" transform="scale(.9)"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></use>
+  <use href="#spark" x="960" y="110" transform="scale(1.1)"><animate attributeName="opacity" values="1;.2;1" dur="2.8s" repeatCount="indefinite"/></use>
 
-  <!-- Pétalos / destellos flotantes estilo anime crepuscular -->
-  <g fill="#FFF7ED" opacity="0.85">
-    <path d="M90 220 Q105 212 116 222 Q103 228 90 220 Z">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 35,-28; 0,0" dur="9s" repeatCount="indefinite"/>
-    </path>
-    <path d="M520 265 Q534 258 544 267 Q532 273 520 265 Z">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 45,-20; 0,0" dur="11s" repeatCount="indefinite"/>
-    </path>
-    <path d="M1020 190 Q1035 182 1046 192 Q1033 198 1020 190 Z">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -30,-25; 0,0" dur="10s" repeatCount="indefinite"/>
-    </path>
+  <!-- Organic illuminated clouds (right and bottom horizon) -->
+  <g filter="url(#cloud)" opacity=".85">
+    <ellipse cx="960" cy="250" rx="260" ry="46" fill="#F48C56" opacity=".55"/>
+    <ellipse cx="1080" cy="210" rx="190" ry="40" fill="#FDBA74" opacity=".6"/>
+    <ellipse cx="760" cy="290" rx="300" ry="36" fill="#7C5295" opacity=".7"/>
+    <ellipse cx="620" cy="300" rx="220" ry="28" fill="#F48C56" opacity=".45"/>
   </g>
+  <rect x="0" y="286" width="1200" height="34" fill="url(#horizon)" opacity=".7"/>
 
-  <!-- Isotipo S hexagonal inspirado en el logo con flotación suave -->
-  <g transform="translate(135, 62)">
-    <animateTransform attributeName="transform" type="translate" values="135,62; 135,55; 135,62" dur="5s" repeatCount="indefinite"/>
-    <!-- Hexágono interior oscuro constelación -->
-    <polygon points="85,12 152,50 152,138 85,176 18,138 18,50" fill="#1E1B4B" fill-opacity="0.72" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
-    <!-- Líneas de constelación internas -->
-    <g stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1">
-      <line x1="58" y1="55" x2="85" y2="42"/><line x1="85" y1="42" x2="115" y2="62"/>
-      <line x1="55" y1="128" x2="85" y2="146"/><line x1="85" y1="146" x2="116" y2="126"/>
+  <!-- Geometric S monogram (left) -->
+  <g transform="translate(70 40)" filter="url(#glowBlur)">
+    <animateTransform attributeName="transform" type="translate" values="70 40; 70 32; 70 40" dur="6s" repeatCount="indefinite" additive="sum"/>
+    <!-- Crisp outer outline -->
+    <path d="M150 20 L40 20 L20 40 L20 110 L40 130 L130 130 L130 170 L0 170 L0 200 L150 200 L180 170 L180 100 L160 80 L60 80 L60 60 L170 60 L170 22 Z"
+          fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="miter"/>
+    <!-- Inner vibrant orange core -->
+    <path d="M150 28 L46 28 L30 44 L30 106 L46 122 L134 122 L134 162 L8 162 L8 192 L150 192 L172 170 L172 102 L154 86 L66 86 L66 54 L160 54 Z"
+          fill="#F97316" opacity=".95"/>
+    <!-- Dark starry constellation interior -->
+    <path d="M120 40 L60 38 L44 60 L44 96 L60 110 L120 110 L120 140 L60 140 L60 170 L160 170 L160 110 L146 96 L80 96"
+          fill="#1A1B4B" opacity=".92"/>
+    <g stroke="#FDBA74" stroke-opacity=".5" stroke-width="1">
+      <line x1="60" y1="58" x2="96" y2="72"/><line x1="96" y1="72" x2="128" y2="58"/>
+      <line x1="96" y1="72" x2="90" y2="120"/><line x1="90" y1="120" x2="140" y2="150"/>
     </g>
     <g fill="#FFFFFF">
-      <circle cx="85" cy="42" r="2.5"/><circle cx="58" cy="55" r="2"/><circle cx="115" cy="62" r="2"/>
-      <circle cx="85" cy="146" r="2.5"/><circle cx="55" cy="128" r="2"/><circle cx="116" cy="126" r="2"/>
+      <circle cx="60" cy="58" r="2"/><circle cx="96" cy="72" r="2.5"/><circle cx="128" cy="58" r="2"/>
+      <circle cx="90" cy="120" r="2"/><circle cx="140" cy="150" r="2.2"/>
     </g>
-    <!-- Trazo blanco exterior -->
-    <path d="M138 56 L85 26 L32 56 L32 84 L138 112 L138 140 L85 170 L32 140" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
-    <!-- Trazo naranja interior -->
-    <path d="M138 56 L85 26 L32 56 L32 84 L138 112 L138 140 L85 170 L32 140" fill="none" stroke="url(#brandOrange)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+    <use href="#spark" x="110" y="120" transform="scale(.7)"><animate attributeName="opacity" values=".4;1;.4" dur="2.5s" repeatCount="indefinite"/></use>
   </g>
 
-  <!-- Tipografía principal alineada a la derecha del isotipo -->
-  <g transform="translate(345, 118)">
-    <text x="0" y="0" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="64" letter-spacing="5" fill="#FFFFFF">SUBAMORI</text>
-    <text x="4" y="42" font-family="'Segoe UI', Arial, sans-serif" font-weight="800" font-size="30" letter-spacing="14" fill="#FB923C">DIGITAL</text>
-    <text x="4" y="76" font-family="'Segoe UI', Arial, sans-serif" font-weight="600" font-size="16.5" letter-spacing="1.6" fill="#F8FAFC" opacity="0.95">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
+  <!-- Drifting wind petals -->
+  <g fill="#FDBA74" opacity=".8">
+    <ellipse cx="420" cy="200" rx="6" ry="2.5" transform="rotate(-25 420 200)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 60 -20; 120 -10" dur="7s" repeatCount="indefinite" additive="sum"/>
+      <animate attributeName="opacity" values="0;.9;0" dur="7s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="500" cy="230" rx="5" ry="2" transform="rotate(30 500 230)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 80 -30; 160 -20" dur="9s" repeatCount="indefinite" additive="sum"/>
+      <animate attributeName="opacity" values="0;.8;0" dur="9s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="380" cy="250" rx="4" ry="1.8" transform="rotate(-10 380 250)">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 50 -40; 110 -30" dur="8s" repeatCount="indefinite" additive="sum"/>
+      <animate attributeName="opacity" values="0;.85;0" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+  </g>
 
-    <!-- Píldoras glassmorphism -->
-    <g transform="translate(0, 98)">
-      <rect x="0" y="0" width="215" height="30" rx="15" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.35"/>
-      <circle cx="16" cy="15" r="3.5" fill="#FB923C"/>
-      <text x="28" y="19.5" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.8" fill="#FFFFFF">HIGH-CONVERTING SITES</text>
+  <!-- Title block -->
+  <g font-family="Plus Jakarta Sans, Arial, sans-serif" text-anchor="start">
+    <text x="300" y="150" font-size="72" font-weight="800" letter-spacing="10" fill="#FFFFFF">SUBAMORI</text>
+    <!-- Sheen sweep across title -->
+    <rect x="300" y="95" width="420" height="70" fill="url(#sheen)" opacity=".7">
+      <animate attributeName="x" values="260;820;820" keyTimes="0;.7;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="300" y="206" font-size="58" font-weight="700" letter-spacing="14" fill="#FB923C">DIGITAL</text>
+    <text x="302" y="248" font-size="16" font-weight="600" letter-spacing="3" fill="#FDE68A">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
+  </g>
 
-      <rect x="227" y="0" width="188" height="30" rx="15" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.35"/>
-      <circle cx="243" cy="15" r="3.5" fill="#FB923C"/>
-      <text x="255" y="19.5" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.8" fill="#FFFFFF">LAUNCHED IN 5–7 DAYS</text>
-
-      <rect x="427" y="0" width="218" height="30" rx="15" fill="#0F172A" fill-opacity="0.45" stroke="#FFFFFF" stroke-opacity="0.35"/>
-      <circle cx="443" cy="15" r="3.5" fill="#FB923C"/>
-      <text x="455" y="19.5" font-family="'Segoe UI', Arial, sans-serif" font-weight="700" font-size="11.5" letter-spacing="0.8" fill="#FFFFFF">100% CLIENT OWNERSHIP</text>
+  <!-- Glassmorphic pills -->
+  <g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">
+    <g>
+      <rect x="300" y="268" width="232" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+      <text x="416" y="287" fill="#FFFFFF">HIGH-CONVERTING SITES</text>
+    </g>
+    <g>
+      <rect x="544" y="268" width="216" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+      <text x="652" y="287" fill="#FFFFFF">LAUNCHED IN 5–7 DAYS</text>
+    </g>
+    <g>
+      <rect x="772" y="268" width="232" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+      <text x="888" y="287" fill="#FFFFFF">100% CLIENT OWNERSHIP</text>
     </g>
   </g>
 </svg>
