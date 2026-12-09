@@ -24,17 +24,14 @@
       <stop offset=".7" stop-color="#FDBA74" stop-opacity=".9"/>
       <stop offset="1" stop-color="#FDBA74" stop-opacity="0"/>
     </linearGradient>
-
     <clipPath id="titleClip">
       <text x="100" y="128" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="10">SUBAMORI</text>
     </clipPath>
-
     <filter id="cloud" x="-30%" y="-40%" width="160%" height="180%">
       <feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="3" seed="7" result="noise"/>
       <feDisplacementMap in="SourceGraphic" in2="noise" scale="50" result="warp"/>
       <feGaussianBlur in="warp" stdDeviation="6"/>
     </filter>
-
     <path id="spark" d="M0 -6 L1.5 -1.5 L6 0 L1.5 1.5 L0 6 L-1.5 1.5 L-6 0 L-1.5 -1.5 Z" fill="#FFFFFF"/>
     <path id="petal" d="M0 0 C5 -6 13 -6 18 0 C13 6 5 6 0 0 Z" fill="#FDBA74"/>
   </defs>
@@ -79,19 +76,19 @@
       </rect>
     </g>
 
-    <rect x="104" y="166" width="280" height="2" fill="url(#accent)"/>
+    <rect x="104" y="172" width="280" height="2" fill="url(#accent)"/>
 
-    <text x="100" y="212" font-size="52" font-weight="700" letter-spacing="16" fill="#FB923C">DIGITAL</text>
-    <text x="102" y="230" font-size="16" font-weight="600" letter-spacing="3" fill="#FDE68A">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
+    <text x="100" y="216" font-size="52" font-weight="700" letter-spacing="16" fill="#FB923C">DIGITAL</text>
+    <text x="102" y="248" font-size="16" font-weight="600" letter-spacing="3" fill="#FDE68A">WEB DESIGN &amp; DIGITAL SOLUTIONS FOR TEXAS BUSINESSES</text>
   </g>
 
   <g font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle">
-    <rect x="101" y="252" width="222" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
-    <text x="212" y="271" fill="#FFFFFF">HIGH-CONVERTING SITES</text>
-    <rect x="325" y="252" width="204" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
-    <text x="427" y="271" fill="#FFFFFF">LAUNCHED IN 5–7 DAYS</text>
-    <rect x="540" y="252" width="222" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
-    <text x="651" y="271" fill="#FFFFFF">100% CLIENT OWNERSHIP</text>
+    <rect x="101" y="266" width="222" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+    <text x="212" y="285" fill="#FFFFFF">HIGH-CONVERTING SITES</text>
+    <rect x="325" y="266" width="204" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+    <text x="427" y="285" fill="#FFFFFF">LAUNCHED IN 5–7 DAYS</text>
+    <rect x="540" y="266" width="222" height="30" rx="15" fill="#FFFFFF" fill-opacity=".14" stroke="#FFFFFF" stroke-opacity=".4"/>
+    <text x="651" y="285" fill="#FFFFFF">100% CLIENT OWNERSHIP</text>
   </g>
 
   <use href="#petal" x="520" y="170" opacity=".9">
@@ -107,4 +104,3 @@
     <animate attributeName="opacity" values="0;.85;0" dur="8s" repeatCount="indefinite"/>
   </use>
 </svg>
-
